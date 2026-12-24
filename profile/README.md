@@ -12,4 +12,4 @@ Personal projects, coding challenges and the exercises I learned programming wit
 - [complete-python-course](https://github.com/My-Programming-Club/complete-python-course): notebooks from a Python bootcamp, basics to advanced modules
 - [cpp-programming-exercises](https://github.com/My-Programming-Club/cpp-programming-exercises): 132 C++ exercises, from basics to object-oriented programming
 
-More about me: [portfolio](https://icon1cc-github-io.vercel.app) · [LinkedIn](https://www.linkedin.com/in/icon1c/)
+More about me: [portfolio](https://icon1cc.github.io/) · [LinkedIn](https://www.linkedin.com/in/icon1c/)
